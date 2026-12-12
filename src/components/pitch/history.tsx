@@ -14,14 +14,14 @@ const EVENTS = [
 
 export function History() {
   return (
-    <Section id="history" className="bg-night-2 py-[120px]">
+    <Section id="history" className="bg-bone/[0.035] py-[120px]">
       <PitchHeading
         max="16ch"
         lead="Crypto payments have always started with an address. Meanwhile the people paid online became one of the largest workforces on earth."
       >
         The problem is old. The market around it just exploded.
       </PitchHeading>
-      <div className="mt-[60px] flex flex-col border-l-2 border-white/12">
+      <div className="mt-[60px] flex flex-col border-l-2 border-bone/12">
         {EVENTS.map(([when, title, body], i) => {
           const now = i === EVENTS.length - 1;
           return (
@@ -30,10 +30,10 @@ export function History() {
               className={`relative flex flex-wrap gap-x-6 gap-y-1 pl-8 ${now ? "" : "pb-[34px]"}`}
             >
               <span
-                className={`absolute top-1.5 -left-[9px] size-4 rounded-full ${now ? "bg-flare shadow-[0_0_16px_#FF5A24]" : "border-2 border-[#7A6D64] bg-night-2"}`}
+                className={`absolute top-1.5 -left-[9px] size-4 rounded-full ${now ? "bg-flare shadow-[0_0_16px_#FF5A24]" : "border-2 border-[#7A6D64] bg-bone/[0.035]"}`}
               />
               <span
-                className={`flex-[0_0_130px] font-display text-lg font-bold ${now ? "text-flare-soft" : "text-mute-2"}`}
+                className={`flex-[0_0_130px] font-display text-lg font-semibold ${now ? "text-flare-soft" : "text-mute-2"}`}
               >
                 {when}
               </span>
