@@ -17,7 +17,7 @@ export function Risks() {
         {RISKS.map(([t, b]) => (
           <div
             key={t}
-            className="flex flex-wrap gap-x-8 gap-y-2 border-t border-white/10 py-[26px] last:border-b"
+            className="flex flex-wrap gap-x-8 gap-y-2 border-t border-bone/10 py-[26px] last:border-b"
           >
             <h3 className="flex-[1_1_320px] text-[22px]">{t}</h3>
             <p className="flex-[1.4_1_420px] text-mute">{b}</p>
