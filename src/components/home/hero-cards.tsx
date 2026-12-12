@@ -14,7 +14,7 @@ function GlassCard({ className = "", children }: { className?: string; children:
 // Cards floating to the left of the phone: money waiting, and who paid.
 export function LeftCards() {
   return (
-    <div className="flex flex-[0_1_260px] flex-col gap-3.5 text-left">
+    <div className="anim-float flex flex-[0_1_260px] flex-col gap-3.5 text-left" style={{ animationDelay: "-2s" }}>
       <GlassCard>
         <div className="text-[13px] text-mute-2">Held in escrow on Stellar</div>
         <div className="mt-0.5 text-[26px] font-semibold tracking-[-0.03em]">$400.00</div>
@@ -34,7 +34,7 @@ export function LeftCards() {
 // Cards floating to the right: verified claim, and the handles behind one account.
 export function RightCards() {
   return (
-    <div className="flex flex-[0_1_260px] flex-col gap-3.5 text-left">
+    <div className="anim-float flex flex-[0_1_260px] flex-col gap-3.5 text-left" style={{ animationDelay: "-4.5s" }}>
       <GlassCard>
         <div className="flex items-center gap-2.5">
           <span className="flex size-7 items-center justify-center rounded-full bg-[rgba(123,224,160,.14)]">
