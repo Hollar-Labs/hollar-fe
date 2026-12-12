@@ -108,7 +108,6 @@ export default async function Image() {
                   border: "2px solid #F6EFE9",
                 }}
               >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={avatar} width={32} height={32} alt="" style={{ borderRadius: 16 }} />
                 <div
                   style={{
