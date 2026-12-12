@@ -17,10 +17,14 @@ const instrument = Instrument_Sans({
   subsets: ["latin"],
 });
 
+const description =
+  "Get paid in USDC by anyone, anywhere, at the handle you already use. No wallet address, no XLM, no setup. Built on Stellar.";
+
 export const metadata: Metadata = {
   title: "Hollar",
-  description:
-    "Get paid in USDC by anyone, anywhere, at the handle you already use. No wallet address, no XLM, no setup. Built on Stellar.",
+  description,
+  openGraph: { title: "Hollar", description, siteName: "Hollar", type: "website" },
+  twitter: { card: "summary_large_image", title: "Hollar", description },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
