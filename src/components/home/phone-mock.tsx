@@ -154,9 +154,7 @@ export function PhoneMock() {
                   <span>now</span>
                 </div>
                 <b className="font-semibold">You got {usd(toast.item.amount)}</b>
-                <div className="truncate text-xs text-mute">
-                  from {toast.item.name} · {toast.item.note}
-                </div>
+                <div className="truncate text-xs text-mute">from {toast.item.name}</div>
               </div>
               <Avatar person={toast.item.person} platform={toast.item.platform} size={36} />
             </div>
@@ -193,7 +191,7 @@ export function PhoneMock() {
                   <span
                     key={`delta-${pulse.key}`}
                     aria-hidden="true"
-                    className="anim-delta absolute top-3.5 right-3.5 rounded-full bg-ember/12 px-2 py-0.5 text-[13px] font-semibold"
+                    className="anim-delta absolute right-3.5 bottom-3.5 rounded-full bg-ember/12 px-2 py-0.5 text-[13px] font-semibold"
                   >
                     +{usd(pulse.delta)}
                   </span>
