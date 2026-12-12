@@ -31,7 +31,7 @@ export function Impact() {
 
       <div className="mt-[60px] grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-4">
         <Card tone="flare" className="gap-2.5 rounded-[32px] p-8">
-          <span className="font-display text-[38px] leading-none font-bold tracking-[-0.035em]">
+          <span className="font-display text-[38px] leading-none font-semibold tracking-[-0.035em]">
             1 claim = 1 account
           </span>
           <h3 className="text-[21px]">New accounts with USDC</h3>
@@ -42,7 +42,7 @@ export function Impact() {
         </Card>
         {ITEMS.map(([k, t, b]) => (
           <Card key={k} className="gap-2.5 rounded-[32px] p-8">
-            <span className="font-display text-[38px] leading-none font-bold tracking-[-0.035em] text-flare-soft">
+            <span className="font-display text-[38px] leading-none font-semibold tracking-[-0.035em] text-flare-soft">
               {k}
             </span>
             <h3 className="text-[21px]">{t}</h3>
@@ -53,7 +53,7 @@ export function Impact() {
 
       <div aria-label="Stellar building blocks used" className="mt-10 flex flex-wrap gap-2.5 text-[15px] font-semibold">
         {BLOCKS.map((b) => (
-          <span key={b} className="rounded-full border border-white/16 bg-white/[0.04] px-4 py-2.5">
+          <span key={b} className="rounded-full border border-bone/16 bg-bone/[0.04] px-4 py-2.5">
             {b}
           </span>
         ))}
