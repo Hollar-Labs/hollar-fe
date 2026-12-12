@@ -9,7 +9,7 @@ import { X_URL } from "@/lib/links";
 
 export default function Home() {
   return (
-    <main className="overflow-hidden">
+    <main className="theme-orange overflow-hidden">
       <Hero />
       <Handles />
       <How />
@@ -17,6 +17,7 @@ export default function Home() {
       <Stellar />
       <Cta />
       <SiteFooter
+        narrow
         links={[
           { href: "#handles", label: "Handles" },
           { href: "#how", label: "How it works" },
