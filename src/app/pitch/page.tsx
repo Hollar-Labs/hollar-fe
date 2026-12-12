@@ -15,10 +15,15 @@ import { Team } from "@/components/pitch/team";
 import { Traction } from "@/components/pitch/traction";
 import { SiteFooter } from "@/components/site-footer";
 
+const title = "Hollar pitch";
+const description =
+  "The Hollar pitch: pay a social handle in USDC on Stellar, held in escrow until the owner verifies and claims.";
+
 export const metadata: Metadata = {
-  title: "Hollar pitch",
-  description:
-    "The Hollar pitch: pay a social handle in USDC on Stellar, held in escrow until the owner verifies and claims.",
+  title,
+  description,
+  openGraph: { title, description, siteName: "Hollar", type: "website" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function PitchPage() {
