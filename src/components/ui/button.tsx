@@ -5,7 +5,7 @@ const variants = {
   light: "bg-bone text-[#120A06]",
   glass: "border border-white/15 bg-white/[0.06] text-bone",
   dark: "bg-ember text-white",
-  "glass-on-flare": "border border-white/40 bg-white/20 text-ember",
+  "glass-on-flare": "border border-ember/22 bg-white/24 text-ember",
 } as const;
 
 const sizes = {
