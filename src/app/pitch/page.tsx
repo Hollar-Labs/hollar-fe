@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Ask } from "@/components/pitch/ask";
-import { Budget } from "@/components/pitch/budget";
+// import { Budget } from "@/components/pitch/budget"; // hidden for now
 import { History } from "@/components/pitch/history";
 import { Impact } from "@/components/pitch/impact";
 import { Market } from "@/components/pitch/market";
@@ -9,7 +9,7 @@ import { PitchHero } from "@/components/pitch/hero";
 import { Plan } from "@/components/pitch/plan";
 import { Problem } from "@/components/pitch/problem";
 import { Risks } from "@/components/pitch/risks";
-import { Roadmap } from "@/components/pitch/roadmap";
+// import { Roadmap } from "@/components/pitch/roadmap"; // hidden for now
 import { SectionNav } from "@/components/pitch/section-nav";
 import { Solution } from "@/components/pitch/solution";
 import { Team } from "@/components/pitch/team";
@@ -35,8 +35,7 @@ export default function PitchPage() {
       <Traction />
       <Model />
       <Plan />
-      <Roadmap />
-      <Budget />
+      {/* Hidden for now: <Roadmap /> <Budget /> */}
       <Risks />
       <Team />
       <Ask />
