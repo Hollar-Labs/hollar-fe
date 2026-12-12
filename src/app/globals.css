@@ -41,3 +41,43 @@ ul {
 a:hover {
   opacity: 0.88;
 }
+
+/* Hero loops: toasts (t), balance (b), activity rows (r), platform picker (h). */
+@keyframes t1{0%,25%{opacity:0;transform:translateY(-16px) scale(.96)}28%,42%{opacity:1;transform:none}46%,100%{opacity:0;transform:translateY(-10px)}}
+@keyframes t2{0%,50%{opacity:0;transform:translateY(-16px) scale(.96)}53%,67%{opacity:1;transform:none}71%,100%{opacity:0;transform:translateY(-10px)}}
+@keyframes t3{0%,75%{opacity:0;transform:translateY(-16px) scale(.96)}78%,92%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(-10px)}}
+@keyframes b0{0%,25%{opacity:1}27%,98%{opacity:0}100%{opacity:1}}
+@keyframes b1{0%,25%{opacity:0}27%,50%{opacity:1}52%,100%{opacity:0}}
+@keyframes b2{0%,50%{opacity:0}52%,75%{opacity:1}77%,100%{opacity:0}}
+@keyframes b3{0%,75%{opacity:0}77%,98%{opacity:1}100%{opacity:0}}
+@keyframes r1{0%,26%{max-height:0;opacity:0}30%,97%{max-height:64px;opacity:1}100%{max-height:0;opacity:0}}
+@keyframes r2{0%,51%{max-height:0;opacity:0}55%,97%{max-height:64px;opacity:1}100%{max-height:0;opacity:0}}
+@keyframes r3{0%,76%{max-height:0;opacity:0}80%,97%{max-height:64px;opacity:1}100%{max-height:0;opacity:0}}
+@keyframes h1{0%,22%{opacity:1;transform:none}25%,97%{opacity:0;transform:translateY(-8px)}100%{opacity:1}}
+@keyframes h2{0%,22%{opacity:0;transform:translateY(8px)}25%,47%{opacity:1;transform:none}50%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes h3{0%,47%{opacity:0;transform:translateY(8px)}50%,72%{opacity:1;transform:none}75%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes h4{0%,72%{opacity:0;transform:translateY(8px)}75%,97%{opacity:1;transform:none}100%{opacity:0}}
+
+@utility loop-t1 { animation: t1 12s infinite; }
+@utility loop-t2 { animation: t2 12s infinite; }
+@utility loop-t3 { animation: t3 12s infinite; }
+@utility loop-b0 { animation: b0 12s infinite; }
+@utility loop-b1 { animation: b1 12s infinite; }
+@utility loop-b2 { animation: b2 12s infinite; }
+@utility loop-b3 { animation: b3 12s infinite; }
+@utility loop-r1 { animation: r1 12s infinite; }
+@utility loop-r2 { animation: r2 12s infinite; }
+@utility loop-r3 { animation: r3 12s infinite; }
+@utility loop-h1 { animation: h1 8s infinite; }
+@utility loop-h2 { animation: h2 8s infinite; }
+@utility loop-h3 { animation: h3 8s infinite; }
+@utility loop-h4 { animation: h4 8s infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
