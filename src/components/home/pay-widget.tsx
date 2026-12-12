@@ -1,4 +1,10 @@
-const PLATFORMS = ["X", "Telegram", "GitHub", "Discord"];
+// Animation classes are written out in full so Tailwind can see them.
+const PLATFORMS = [
+  { name: "X", loop: "loop-h1" },
+  { name: "Telegram", loop: "loop-h2 opacity-0" },
+  { name: "GitHub", loop: "loop-h3 opacity-0" },
+  { name: "Discord", loop: "loop-h4 opacity-0" },
+];
 
 // Glass "pay any handle" bar. The platform label cycles through loop-h1..h4.
 export function PayWidget() {
@@ -8,12 +14,12 @@ export function PayWidget() {
       className="mt-9 flex max-w-[500px] items-center gap-2.5 rounded-3xl border border-white/14 bg-white/[0.07] p-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,.12),0_30px_60px_-30px_rgba(0,0,0,.7)] backdrop-blur-[18px]"
     >
       <div className="relative h-[52px] w-[132px] flex-none overflow-hidden rounded-2xl border border-white/12 bg-white/8 text-base font-semibold">
-        {PLATFORMS.map((p, i) => (
+        {PLATFORMS.map((p) => (
           <span
-            key={p}
-            className={`loop-h${i + 1} absolute inset-0 flex items-center justify-between px-3.5 ${i ? "opacity-0" : ""}`}
+            key={p.name}
+            className={`${p.loop} absolute inset-0 flex items-center justify-between px-3.5`}
           >
-            {p}
+            {p.name}
             <span className="text-xs text-mute-3">▾</span>
           </span>
         ))}
