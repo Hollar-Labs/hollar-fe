@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Avatar, FACES } from "@/components/avatar";
+import { Avatar } from "@/components/avatar";
 
 function GlassCard({ className = "", children }: { className?: string; children: ReactNode }) {
   return (
@@ -21,7 +21,7 @@ export function LeftCards() {
         <div className="mt-1 text-[13px] text-mute">Refunds to the sender after 30 days if unclaimed</div>
       </GlassCard>
       <GlassCard className="flex items-center gap-3">
-        <Avatar face={FACES.kai} platform="telegram" size={40} />
+        <Avatar person="kai" platform="telegram" size={40} />
         <div className="leading-[1.3]">
           <div className="font-semibold">@kai paid you</div>
           <div className="text-[13px] text-mute">waiting for you to verify</div>
@@ -59,9 +59,9 @@ export function RightCards() {
       <GlassCard>
         <div className="text-[13px] text-mute-2">Linked handles</div>
         <div className="mt-2.5 flex gap-2.5">
-          <Avatar face={FACES.sam} platform="x" size={36} />
-          <Avatar face={FACES.sam} platform="telegram" size={36} />
-          <Avatar face={FACES.sam} platform="email" size={36} />
+          <Avatar person="sam" platform="x" size={36} />
+          <Avatar person="sam" platform="telegram" size={36} />
+          <Avatar person="sam" platform="email" size={36} />
         </div>
         <div className="mt-2.5 text-[13px] text-mute">One account behind all of them</div>
       </GlassCard>
