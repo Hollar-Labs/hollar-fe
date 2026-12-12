@@ -6,12 +6,12 @@ const ALUM = ["Arcium Fellowship alumnus", "Turbin3", "Stellar Kasol Buildstatio
 
 export function Team() {
   return (
-    <Section id="team" className="bg-night-2 py-[120px]">
+    <Section id="team" className="bg-bone/[0.035] py-[120px]">
       <PitchHeading max="15ch">Built by a founder who ships and wins.</PitchHeading>
       <div className="mt-[60px] flex flex-wrap items-start gap-x-14 gap-y-8">
         <div
           aria-hidden="true"
-          className="flex size-40 items-center justify-center rounded-[44px] bg-[linear-gradient(160deg,#FF6A35,#E2360A)] font-display text-[72px] font-bold text-ember shadow-[inset_0_1px_0_rgba(255,255,255,.35),0_30px_60px_-24px_rgba(255,79,31,.7)]"
+          className="flex size-40 items-center justify-center rounded-[44px] bg-[linear-gradient(160deg,#FF6A35,#E2360A)] font-display text-[72px] font-semibold text-ember shadow-[inset_0_1px_0_rgba(255,255,255,.35),0_30px_60px_-24px_rgba(255,79,31,.7)]"
         >
           S
         </div>
@@ -25,12 +25,12 @@ export function Team() {
           </p>
           <div className="mt-6 flex flex-wrap gap-2.5 text-[15px] font-semibold">
             {WINS.map((w) => (
-              <span key={w} className="rounded-full bg-bone px-4 py-2.5 text-[#120A06]">
+              <span key={w} className="rounded-full bg-bone px-4 py-2.5 text-night">
                 {w}
               </span>
             ))}
             {ALUM.map((a) => (
-              <span key={a} className="rounded-full border border-white/14 bg-white/[0.07] px-4 py-2.5">
+              <span key={a} className="rounded-full border border-bone/14 bg-bone/[0.07] px-4 py-2.5">
                 {a}
               </span>
             ))}
