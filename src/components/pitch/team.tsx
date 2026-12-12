@@ -11,7 +11,7 @@ export function Team() {
       <div className="mt-[60px] flex flex-wrap items-start gap-x-14 gap-y-8">
         <div
           aria-hidden="true"
-          className="flex size-40 items-center justify-center rounded-[44px] bg-[linear-gradient(160deg,#FF6A35,#E2360A)] font-display text-[72px] font-semibold text-ember shadow-[inset_0_1px_0_rgba(255,255,255,.35),0_30px_60px_-24px_rgba(255,79,31,.7)]"
+          className="flex size-40 items-center justify-center rounded-[44px] bg-flare/14 font-display text-[72px] font-semibold text-flare-soft"
         >
           S
         </div>
