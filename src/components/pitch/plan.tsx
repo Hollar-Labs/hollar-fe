@@ -29,12 +29,12 @@ const MEASURES = [
 
 export function Plan() {
   return (
-    <Section id="plan" className="bg-night-2 py-[120px]">
+    <Section id="plan" className="bg-bone/[0.035] py-[120px]">
       <PitchHeading max="15ch">In 15 days, anyone can pay an X handle on mainnet.</PitchHeading>
       <div className="mt-[60px] grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-4">
         {PHASES.map(([days, title, items]) => (
           <Card key={days} className="gap-3 rounded-[32px] p-7">
-            <span className="font-display text-base font-bold text-flare-soft">{days}</span>
+            <span className="font-display text-base font-semibold text-flare-soft">{days}</span>
             <h3 className="text-[22px]">{title}</h3>
             <ul className="flex list-disc flex-col gap-1.5 pl-[18px] text-mute">
               {items.map((i) => (
@@ -57,10 +57,10 @@ export function Plan() {
         <table className="w-full border-collapse text-base">
           <thead>
             <tr>
-              <th className="border-b border-white/12 px-3 py-3.5 text-left text-sm font-semibold text-mute-2">
+              <th className="border-b border-bone/12 px-3 py-3.5 text-left text-sm font-semibold text-mute-2">
                 Success measure, checked on a public stats page
               </th>
-              <th className="border-b border-white/12 px-3 py-3.5 text-right text-sm font-semibold text-mute-2">
+              <th className="border-b border-bone/12 px-3 py-3.5 text-right text-sm font-semibold text-mute-2">
                 Target by day 15
               </th>
             </tr>
@@ -68,8 +68,8 @@ export function Plan() {
           <tbody>
             {MEASURES.map(([k, v]) => (
               <tr key={k}>
-                <td className="border-b border-white/8 px-3 py-3.5">{k}</td>
-                <td className="border-b border-white/8 px-3 py-3.5 text-right font-display text-[22px] font-bold">
+                <td className="border-b border-bone/8 px-3 py-3.5">{k}</td>
+                <td className="border-b border-bone/8 px-3 py-3.5 text-right font-display text-[22px] font-semibold">
                   {v}
                 </td>
               </tr>
