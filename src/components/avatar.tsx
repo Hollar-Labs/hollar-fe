@@ -1,19 +1,24 @@
 import type { ReactNode } from "react";
+import { discordPath, githubPath, telegramPath, xPath } from "@/lib/brand-icons";
 
 export type Platform = "x" | "telegram" | "email" | "github" | "discord";
 
-// Ring and badge colour per platform, plus the glyph drawn inside the badge.
-const PLATFORMS: Record<Platform, { color: string; glyph: ReactNode }> = {
-  x: {
-    color: "#F6EFE9",
-    glyph: <path d="M7 7l10 10M17 7L7 17" stroke="#0C0806" strokeWidth="2.6" strokeLinecap="round" />,
-  },
+// Ring colour, badge background, and the real platform logo drawn inside the badge.
+// `size` is the logo's share of the badge; Telegram's logo is its own circle so it fills it.
+const PLATFORMS: Record<
+  Platform,
+  { color: string; badgeBg?: string; size: string; glyph: ReactNode }
+> = {
+  x: { color: "#F6EFE9", size: "58%", glyph: <path d={xPath} fill="#0C0806" /> },
   telegram: {
     color: "#2AABEE",
-    glyph: <path d="M4.5 11.5l14-6-3.5 13-3.6-4.2-2.4 2.4.3-3.7z" fill="#fff" />,
+    badgeBg: "#fff",
+    size: "100%",
+    glyph: <path d={telegramPath} fill="#2AABEE" />,
   },
   email: {
     color: "#E8912A",
+    size: "62%",
     glyph: (
       <>
         <rect x="4.5" y="6.5" width="15" height="11" rx="2" fill="none" stroke="#fff" strokeWidth="2" />
@@ -21,28 +26,8 @@ const PLATFORMS: Record<Platform, { color: string; glyph: ReactNode }> = {
       </>
     ),
   },
-  github: {
-    color: "#8B949E",
-    glyph: (
-      <path
-        d="M9 8l-4 4 4 4M15 8l4 4-4 4"
-        fill="none"
-        stroke="#fff"
-        strokeWidth="2.4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    ),
-  },
-  discord: {
-    color: "#5865F2",
-    glyph: (
-      <path
-        d="M5 7.5a2.5 2.5 0 0 1 2.5-2.5h9A2.5 2.5 0 0 1 19 7.5v6a2.5 2.5 0 0 1-2.5 2.5H11l-4 3v-3h0A2 2 0 0 1 5 14z"
-        fill="#fff"
-      />
-    ),
-  },
+  github: { color: "#8B949E", size: "62%", glyph: <path d={githubPath} fill="#fff" /> },
+  discord: { color: "#5865F2", size: "66%", glyph: <path d={discordPath} fill="#fff" /> },
 };
 
 const HAIR = {
@@ -123,9 +108,9 @@ export function Avatar({
       {p && (
         <span
           className="absolute -right-[5px] -bottom-[5px] flex items-center justify-center rounded-full border-2 border-night transition-colors duration-700"
-          style={{ width: badge, height: badge, background: p.color }}
+          style={{ width: badge, height: badge, background: p.badgeBg ?? p.color }}
         >
-          <svg viewBox="0 0 24 24" width="62%" height="62%" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width={p.size} height={p.size} aria-hidden="true">
             {p.glyph}
           </svg>
         </span>
