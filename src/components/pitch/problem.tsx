@@ -3,8 +3,8 @@ import { GradientText } from "@/components/ui/gradient-text";
 import { Section } from "@/components/ui/section";
 import { PitchHeading, Source } from "./heading";
 
-const WARN = "self-start rounded-full bg-flare/16 px-2.5 py-1 text-[13px] font-semibold text-flare-soft";
-const WELL = "flex min-h-[150px] flex-col justify-center rounded-[20px] border border-white/8 bg-[#140D0A] p-5 text-sm";
+const WARN = "self-start rounded-full bg-flare/14 px-2.5 py-1 text-[13px] font-semibold text-flare-soft";
+const WELL = "flex min-h-[150px] flex-col justify-center rounded-[20px] border border-bone/8 bg-bone/5 p-5 text-sm";
 
 export function Problem() {
   return (
@@ -37,9 +37,9 @@ export function Problem() {
         <Card className="gap-3.5 rounded-[32px] p-7">
           <div className={`${WELL} gap-3`}>
             <div className="flex items-center gap-2.5 font-semibold">
-              <span className="rounded-xl bg-white/[0.07] px-3 py-2">Client</span>
+              <span className="rounded-xl bg-bone/[0.07] px-3 py-2">Client</span>
               <span className="text-[22px] text-flare">→</span>
-              <span className="rounded-xl bg-white/[0.07] px-3 py-2">No wallet yet</span>
+              <span className="rounded-xl bg-bone/[0.07] px-3 py-2">No wallet yet</span>
             </div>
             <span className={WARN}>Payment can&apos;t be sent</span>
           </div>
@@ -56,12 +56,12 @@ export function Problem() {
               ["From client A", "$1,200"],
               ["From client B", "$850"],
             ].map(([k, v]) => (
-              <div key={k} className="flex justify-between rounded-[10px] bg-white/[0.06] px-2.5 py-1.5">
+              <div key={k} className="flex justify-between rounded-[10px] bg-bone/[0.06] px-2.5 py-1.5">
                 <span>{k}</span>
                 <b>{v}</b>
               </div>
             ))}
-            <div className="flex justify-between rounded-[10px] bg-flare/16 px-2.5 py-1.5 text-flare-soft">
+            <div className="flex justify-between rounded-[10px] bg-flare/14 px-2.5 py-1.5 text-flare-soft">
               <span>Visible to</span>
               <b>Everyone</b>
             </div>
