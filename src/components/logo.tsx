@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { useId } from "react";
-
-const PETAL =
-  "M0-29C6.5-29 7.5-21 5-12.5L1.6-7.5Q0-5.8-1.6-7.5L-5-12.5C-7.5-21-6.5-29 0-29Z";
+import { petalPath } from "@/lib/brand-icons";
 
 // Six-point star with an open centre. `solid` fills with a flat colour, default is the flare gradient.
 export function Mark({
@@ -41,7 +39,7 @@ export function Mark({
       )}
       <g fill={solid ?? `url(#${id})`}>
         {[0, 60, 120, 180, 240, 300].map((r) => (
-          <path key={r} d={PETAL} transform={r ? `rotate(${r})` : undefined} />
+          <path key={r} d={petalPath} transform={r ? `rotate(${r})` : undefined} />
         ))}
         <circle r="4.6" />
       </g>
