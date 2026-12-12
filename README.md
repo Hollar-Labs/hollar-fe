@@ -3,7 +3,7 @@
 Marketing site for Hollar: your social handle is your dollar account. Built on Stellar.
 
 - `/` home page
-- `/pitch` Instaward pitch
+- `/pitch` the Hollar pitch
 
 ## Develop
 
