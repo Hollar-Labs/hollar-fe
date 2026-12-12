@@ -56,6 +56,51 @@
   }
 }
 
+/* Phone illustration. Class names are written out in full wherever used so Tailwind can see them. */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes toast-in {
+  0% { opacity: 0; transform: translateY(-84px) scale(.94); }
+  55% { opacity: 1; transform: translateY(7px) scale(1.012); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes toast-out {
+  0% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(-72px) scale(.96); }
+}
+@keyframes row-in {
+  0% { grid-template-rows: 0fr; opacity: 0; transform: translateY(-10px); }
+  100% { grid-template-rows: 1fr; opacity: 1; transform: none; }
+}
+@keyframes row-flash {
+  0% { background-color: rgba(255, 90, 36, .24); }
+  100% { background-color: rgba(255, 90, 36, 0); }
+}
+@keyframes card-ping {
+  0% { box-shadow: 0 0 0 0 rgba(255, 190, 150, .55); }
+  100% { box-shadow: 0 0 0 20px rgba(255, 190, 150, 0); }
+}
+@keyframes sheen {
+  0% { transform: translateX(-130%) skewX(-18deg); }
+  100% { transform: translateX(300%) skewX(-18deg); }
+}
+@keyframes delta-rise {
+  0% { opacity: 0; transform: translateY(8px); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-16px); }
+}
+
+@utility anim-float { animation: float 7s ease-in-out infinite; }
+@utility anim-toast-in { animation: toast-in .7s cubic-bezier(.2, .9, .3, 1) both; }
+@utility anim-toast-out { animation: toast-out .45s cubic-bezier(.5, 0, .75, 0) both; }
+@utility anim-row-in { animation: row-in .85s cubic-bezier(.22, 1, .36, 1) both; }
+@utility anim-row-flash { animation: row-flash 2.2s ease-out both; }
+@utility anim-card-ping { animation: card-ping .95s ease-out both; }
+@utility anim-sheen { animation: sheen 1.2s ease-out both; }
+@utility anim-delta { animation: delta-rise 1.7s ease-out both; }
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
