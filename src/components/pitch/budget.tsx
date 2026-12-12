@@ -28,7 +28,7 @@ export function Budget() {
             <div className="h-3.5 flex-[1_1_300px] rounded-[7px] bg-white/[0.06]">
               <div
                 className="h-3.5 rounded-[7px] bg-gradient-to-r from-[#FFB27A] to-[#FF4F1F]"
-                style={{ width: `${(amount / TOTAL) * 100}%` }}
+                style={{ width: `${(amount / LINES[0][2]) * 100}%` }}
               />
             </div>
             <b className="flex-[0_0_80px] text-right font-display text-xl font-bold">{usd(amount)}</b>
