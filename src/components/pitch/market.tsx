@@ -2,9 +2,9 @@ import { GradientText } from "@/components/ui/gradient-text";
 import { Section } from "@/components/ui/section";
 import { PitchHeading, Source } from "./heading";
 
-const BIG = "font-display text-[clamp(36px,4.6vw,60px)] leading-[1.05] font-bold tracking-[-0.04em]";
-const STAT = "font-display text-[clamp(40px,4.6vw,60px)] leading-none font-bold tracking-[-0.04em]";
-const LABEL = "flex-[0_0_100px] font-display text-2xl font-bold";
+const BIG = "font-display text-[clamp(36px,4.6vw,60px)] leading-[1.05] font-semibold tracking-[-0.04em]";
+const STAT = "font-display text-[clamp(40px,4.6vw,60px)] leading-none font-semibold tracking-[-0.04em]";
+const LABEL = "flex-[0_0_100px] font-display text-2xl font-semibold";
 
 const STATS = [
   ["40M to 80M", "Digital nomads worldwide, by MBO Partners and Nomads.com estimates."],
@@ -23,7 +23,7 @@ export function Market() {
       </PitchHeading>
 
       <div aria-label="Market size, not to scale" className="mt-[60px] flex flex-col items-center gap-3.5">
-        <div className="flex w-full flex-wrap items-center gap-x-8 gap-y-3 rounded-[32px] border border-white/12 bg-white/5 p-9 shadow-[inset_0_1px_0_rgba(255,255,255,.1)]">
+        <div className="flex w-full flex-wrap items-center gap-x-8 gap-y-3 rounded-[32px] border border-bone/12 bg-bone/[0.035] p-9 shadow-[0_20px_50px_-34px_rgba(0,0,0,.45)]">
           <span className={`${LABEL} text-mute-2`}>TAM</span>
           <div className="flex-[1_1_360px]">
             <div className={BIG}>154M to 435M people</div>
@@ -32,7 +32,7 @@ export function Market() {
             </p>
           </div>
         </div>
-        <div className="flex w-[86%] max-w-full flex-wrap items-center gap-x-8 gap-y-3 rounded-[32px] bg-[linear-gradient(160deg,#FF6A35,#E2360A)] p-9 text-ember shadow-[inset_0_1px_0_rgba(255,255,255,.35),0_30px_70px_-30px_rgba(255,79,31,.7)]">
+        <div className="flex w-[86%] max-w-full flex-wrap items-center gap-x-8 gap-y-3 rounded-[32px] bg-[linear-gradient(160deg,#FF7A45,#E2360A)] p-9 text-ember shadow-[inset_0_1px_0_rgba(255,255,255,.35),0_30px_70px_-30px_rgba(255,79,31,.45)]">
           <span className={LABEL}>SAM</span>
           <div className="flex-[1_1_320px]">
             <div className={BIG}>About $100B a year</div>
@@ -42,7 +42,7 @@ export function Market() {
             </p>
           </div>
         </div>
-        <div className="flex w-[64%] max-w-full flex-wrap items-center gap-x-8 gap-y-3 rounded-[32px] border border-[rgba(255,120,70,.3)] bg-flare/10 p-9">
+        <div className="flex w-[64%] max-w-full flex-wrap items-center gap-x-8 gap-y-3 rounded-[32px] border border-[rgba(255,79,31,.22)] bg-flare/8 p-9">
           <span className={`${LABEL} text-flare-soft`}>SOM</span>
           <div className="flex-[1_1_280px]">
             <div className={`${BIG} text-flare-soft`}>10,000 handles</div>
@@ -58,7 +58,7 @@ export function Market() {
         market data.
       </Source>
 
-      <div className="mt-16 grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-8 border-t border-white/10 pt-8">
+      <div className="mt-16 grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-8 border-t border-bone/10 pt-8">
         {STATS.map(([n, t]) => (
           <div key={n}>
             <div className={STAT}>{n}</div>
@@ -67,7 +67,7 @@ export function Market() {
         ))}
       </div>
 
-      <div className="mt-12 flex flex-wrap items-center justify-between gap-x-12 gap-y-6 rounded-[32px] border border-white/10 bg-[radial-gradient(60%_120%_at_90%_50%,rgba(255,79,31,.3),rgba(255,79,31,0)_70%)] bg-white/[0.04] p-10">
+      <div className="mt-12 flex flex-wrap items-center justify-between gap-x-12 gap-y-6 rounded-[32px] border border-bone/10 bg-[radial-gradient(60%_120%_at_90%_50%,rgba(255,79,31,.3),rgba(255,79,31,0)_70%)] bg-bone/[0.04] p-10">
         <div className="flex-[1_1_420px]">
           <h3 className="text-[30px]">Nomads alone are a billion-dollar opportunity</h3>
           <p className="mt-2.5 text-[17px] text-mute">
@@ -75,7 +75,7 @@ export function Market() {
             nearly $8 billion in payments a year.
           </p>
         </div>
-        <div className="font-display text-[clamp(60px,7.4vw,104px)] leading-none font-bold tracking-[-0.05em]">
+        <div className="font-display text-[clamp(60px,7.4vw,104px)] leading-none font-semibold tracking-[-0.05em]">
           <GradientText>~$7.9B</GradientText>
         </div>
       </div>
