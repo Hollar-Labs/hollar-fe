@@ -9,10 +9,17 @@ export const contentType = "image/png";
 
 const font = (file: string) => readFile(join(process.cwd(), "assets/fonts", file));
 
+const photo = async (name: string) =>
+  `data:image/jpeg;base64,${(await readFile(join(process.cwd(), "public/avatars", name))).toString("base64")}`;
+
 const ROTATIONS = [0, 60, 120, 180, 240, 300];
 
 export default async function Image() {
-  const [regular, semibold] = await Promise.all([font("Geist-400.ttf"), font("Geist-600.ttf")]);
+  const [regular, semibold, avatar] = await Promise.all([
+    font("Geist-400.ttf"),
+    font("Geist-600.ttf"),
+    photo("acme.jpg"),
+  ]);
 
   return new ImageResponse(
     (
@@ -101,16 +108,8 @@ export default async function Image() {
                   border: "2px solid #F6EFE9",
                 }}
               >
-                <svg viewBox="0 0 40 40" width="32" height="32" style={{ borderRadius: 16 }}>
-                  <rect width="40" height="40" fill="#FFE9DB" />
-                  <path d="M5 41c1.2-8.5 7.2-12.6 15-12.6S33.8 32.5 35 41z" fill="#0B0D12" />
-                  <rect x="17" y="21" width="6" height="8" rx="3" fill="#F1C7A3" />
-                  <circle cx="20" cy="16.5" r="7.6" fill="#F1C7A3" />
-                  <path
-                    d="M11 17.5c0-7.5 4-11.5 9-11.5s9 4 9 11.5v9c-1.7-1.6-2.8-5.4-3-8.6-1.8.8-3.8 1.1-6 1.1s-4.2-.3-6-1.1c-.2 3.2-1.3 7-3 8.6z"
-                    fill="#7A4E31"
-                  />
-                </svg>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={avatar} width={32} height={32} alt="" style={{ borderRadius: 16 }} />
                 <div
                   style={{
                     position: "absolute",
