@@ -114,7 +114,7 @@ export function Avatar({
   const badge = Math.round(size * 0.4);
   return (
     <span
-      className={`relative block flex-none rounded-full p-0.5 ${className}`}
+      className={`relative block flex-none rounded-full p-0.5 transition-[border-color] duration-700 ${className}`}
       style={{ width: size, height: size, border: p ? `2px solid ${p.color}` : undefined }}
     >
       <span className="block size-full overflow-hidden rounded-full">
@@ -122,7 +122,7 @@ export function Avatar({
       </span>
       {p && (
         <span
-          className="absolute -right-[5px] -bottom-[5px] flex items-center justify-center rounded-full border-2 border-night"
+          className="absolute -right-[5px] -bottom-[5px] flex items-center justify-center rounded-full border-2 border-night transition-colors duration-700"
           style={{ width: badge, height: badge, background: p.color }}
         >
           <svg viewBox="0 0 24 24" width="62%" height="62%" aria-hidden="true">
