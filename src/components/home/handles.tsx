@@ -1,4 +1,4 @@
-import { Avatar, FACES, type Platform } from "@/components/avatar";
+import { Avatar, type Platform } from "@/components/avatar";
 import { Section } from "@/components/ui/section";
 
 const HANDLES: {
@@ -55,7 +55,7 @@ export function Handles() {
           >
             <div className="flex items-center gap-2">
               {h.platforms.map((p) => (
-                <Avatar key={p} face={FACES.sam} platform={p} size={52} />
+                <Avatar key={p} person="sam" platform={p} size={52} />
               ))}
               <span
                 className={`ml-auto rounded-full px-2.5 py-1 text-xs font-medium ${h.featured ? "bg-bone text-[#120A06]" : "border border-bone/12 bg-bone/4 text-[#E9DED5]"}`}
