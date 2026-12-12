@@ -20,7 +20,7 @@ const CHIPS = ["X @sam", "Telegram @sam", "Discord sam"];
 
 function Row({ r }: { r: (typeof ROWS)[number] }) {
   return (
-    <div className="flex items-center gap-2.5 border-b border-white/[0.07] py-2.5 last:border-b-0">
+    <div className="flex items-center gap-2.5 py-2.5">
       <span
         className="flex size-[34px] flex-none items-center justify-center rounded-full text-xs font-semibold"
         style={{ background: r.bg }}
@@ -97,7 +97,10 @@ export function PhoneMock() {
               <div className="mt-0.5 text-[13px] text-mute-2">Activity</div>
               <div className="flex flex-col text-sm">
                 {ROWS.map((r) => (
-                  <div key={r.name} className={r.loop ? `${r.loop} max-h-16 overflow-hidden` : ""}>
+                  <div
+                    key={r.name}
+                    className={`border-b border-white/[0.07] last:border-b-0 ${r.loop ? `${r.loop} max-h-16 overflow-hidden` : ""}`}
+                  >
                     <Row r={r} />
                   </div>
                 ))}
