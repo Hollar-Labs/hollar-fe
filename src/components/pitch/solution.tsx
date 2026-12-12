@@ -19,7 +19,7 @@ const POINTS = [
 
 export function Solution() {
   return (
-    <Section id="solution" className="bg-night-2 py-[120px]">
+    <Section id="solution" className="bg-bone/[0.035] py-[120px]">
       <PitchHeading
         max="16ch"
         lead="Anyone can pay you through the social account they already know you by. You prove it's yours on Hollar, and the money is released to you."
@@ -33,10 +33,10 @@ export function Solution() {
           return (
             <Card
               key={k}
-              tone={last ? "solid" : "glass-strong"}
-              className="gap-2 rounded-3xl bg-white/5 p-6"
+              tone={last ? "solid" : "glass"}
+              className="gap-2 rounded-3xl p-6"
             >
-              <b className={`font-display text-base font-bold ${last ? "" : "text-flare-soft"}`}>{k}</b>
+              <b className={`font-display text-base font-semibold ${last ? "" : "text-flare-soft"}`}>{k}</b>
               <p className={`text-[15px] ${last ? "" : "text-mute"}`}>{v}</p>
             </Card>
           );
@@ -60,7 +60,7 @@ export function Solution() {
 
       <div className="mt-[60px] grid grid-cols-[repeat(auto-fit,minmax(min(420px,100%),1fr))] gap-x-12 gap-y-7">
         {POINTS.map(([t, b]) => (
-          <div key={t} className="border-t border-white/12 pt-[18px]">
+          <div key={t} className="border-t border-bone/12 pt-[18px]">
             <h3 className="text-[22px]">{t}</h3>
             <p className="mt-1.5 text-mute">{b}</p>
           </div>
