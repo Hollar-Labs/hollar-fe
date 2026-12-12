@@ -1,12 +1,18 @@
 import { Mark } from "@/components/logo";
 
+// Animation classes are written out in full so Tailwind can see them.
 const TOASTS = [
-  { amount: "$400.00", from: "@acme_studio on X" },
-  { amount: "$120.00", from: "@mia on Telegram" },
-  { amount: "$750.00", from: "@dao_grants on Discord" },
+  { amount: "$400.00", from: "@acme_studio on X", loop: "loop-t1" },
+  { amount: "$120.00", from: "@mia on Telegram", loop: "loop-t2" },
+  { amount: "$750.00", from: "@dao_grants on Discord", loop: "loop-t3" },
 ];
 
-const BALANCES = ["$850.00", "$1,250.00", "$1,370.00", "$2,120.00"];
+const BALANCES = [
+  { text: "$850.00", loop: "loop-b0 opacity-0" },
+  { text: "$1,250.00", loop: "loop-b1 opacity-0" },
+  { text: "$1,370.00", loop: "loop-b2 opacity-0" },
+  { text: "$2,120.00", loop: "loop-b3" },
+];
 
 const ROWS = [
   { name: "@dao_grants", via: "Discord", amount: "+$750.00", initial: "D", bg: "#5865F2", loop: "loop-r3" },
@@ -46,10 +52,10 @@ export function PhoneMock() {
             <div className="relative flex h-full flex-col gap-3.5 overflow-hidden rounded-[42px] bg-gradient-to-b from-[#1A110D] to-[#0E0907_60%] px-[18px] pt-[58px] pb-[18px] text-bone">
               <div className="absolute top-3 left-1/2 -ml-[46px] h-7 w-[92px] rounded-[20px] bg-black" />
 
-              {TOASTS.map((t, i) => (
+              {TOASTS.map((t) => (
                 <div
                   key={t.amount}
-                  className={`loop-t${i + 1} absolute top-[50px] right-3 left-3 z-[3] flex items-center gap-3 rounded-[20px] border border-white/12 bg-[#241A15] px-3.5 py-3 opacity-0 shadow-[0_20px_40px_-14px_rgba(0,0,0,.9)]`}
+                  className={`${t.loop} absolute top-[50px] right-3 left-3 z-[3] flex items-center gap-3 rounded-[20px] border border-white/12 bg-[#241A15] px-3.5 py-3 opacity-0 shadow-[0_20px_40px_-14px_rgba(0,0,0,.9)]`}
                 >
                   <span className="flex size-9 flex-none items-center justify-center rounded-xl bg-[#120A06]">
                     <Mark size={22} />
@@ -74,12 +80,9 @@ export function PhoneMock() {
               <div>
                 <div className="text-[13px] text-mute-2">Balance</div>
                 <div className="relative mt-0.5 h-[50px] font-display text-[44px] leading-[50px] font-semibold tracking-[-0.035em]">
-                  {BALANCES.map((b, i) => (
-                    <span
-                      key={b}
-                      className={`loop-b${i} absolute top-0 left-0 ${i < 3 ? "opacity-0" : ""}`}
-                    >
-                      {b}
+                  {BALANCES.map((b) => (
+                    <span key={b.text} className={`${b.loop} absolute top-0 left-0`}>
+                      {b.text}
                     </span>
                   ))}
                 </div>
