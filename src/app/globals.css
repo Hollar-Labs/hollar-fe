@@ -15,31 +15,28 @@
   --font-display: var(--font-instrument), var(--font-inter), sans-serif;
 }
 
-body {
-  margin: 0;
-  background: var(--color-night);
-  color: var(--color-bone);
-  font-family: var(--font-sans);
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-}
+@layer base {
+  body {
+    margin: 0;
+    background: var(--color-night);
+    color: var(--color-bone);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-display);
-  margin: 0;
-  letter-spacing: -0.03em;
-  line-height: 1.02;
-}
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.02;
+  }
 
-p,
-ul {
-  margin: 0;
-}
-
-a:hover {
-  opacity: 0.88;
+  a:hover {
+    opacity: 0.88;
+  }
 }
 
 /* Hero loops: toasts (t), balance (b), activity rows (r), platform picker (h). */
