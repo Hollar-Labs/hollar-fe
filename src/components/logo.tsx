@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { useId } from "react";
 
 const PETAL =
@@ -50,12 +51,12 @@ export function Mark({
 
 export function Logo({ size = 30, className }: { size?: number; className?: string }) {
   return (
-    <a
+    <Link
       href="/"
       className={`flex items-center gap-2.5 font-display font-bold leading-none tracking-[-0.045em] text-bone no-underline ${className ?? ""}`}
     >
       <Mark size={size} />
       hollar
-    </a>
+    </Link>
   );
 }
